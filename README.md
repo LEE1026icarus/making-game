@@ -39,12 +39,7 @@
 ## Project Structure
 - `index.html`: 게임 UI, 렌더링, 입력 처리, 게임 로직 전체
 
-## Screenshot
-이미지를 주시면 아래 섹션에 추가해드리겠습니다.
-
-```md
-![게임 화면](./docs/screenshot.png)
-```
+## Screenshot<img width="1680" height="1050" alt="스크린샷 2026-02-18 오후 3 44 25" src="https://github.com/user-attachments/assets/052b04eb-56e5-4d25-8b28-9f8914244b98" />
 
 ## Repository
 - GitHub: https://github.com/LEE1026icarus/making-game
